@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { margin: 0; background: #080030; color: white; font-family: sans-serif; }
+    .container { width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center; perspective: 1200px; }
+    .stack { position: relative; width: 400px; height: 300px; transform-style: preserve-3d; }
+    .card { position: absolute; top: 50%; left: 50%; width: 400px; height: 300px; background: linear-gradient(135deg, #160070, #0a0040); border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; font-size: 48px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="stack" id="stack">
+      <div class="card">1</div>
+      <div class="card">2</div>
+      <div class="card">3</div>
+      <div class="card">4</div>
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script>
+    console.log('GSAP loaded:', typeof gsap !== 'undefined');
+    var cards = document.querySelectorAll('.card');
+    console.log('Found cards:', cards.length);
+    
+    cards.forEach(function(card, i) {
+      gsap.set(card, {
+        x: i * 60,
+        y: -i * 70,
+        z: -i * 90,
+        xPercent: -50,
+        yPercent: -50,
+        zIndex: cards.length - i,
+        force3D: true
+      });
+      console.log('Placed card', i);
+    });
+    
+    console.log('Test complete - cards should be visible and stacked');
+  </script>
+</body>
+</html>

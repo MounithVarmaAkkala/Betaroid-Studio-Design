@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Betaroid Studios — Digital Design & Web Agency</title>
+  <meta name="description" content="Betaroid Studios is a premium digital design and web development agency. We craft identities, interfaces, and experiences that convert attention into obsession." />
+  <meta name="keywords" content="digital design agency, web development, branding, UI UX design, motion design, Betaroid Studios" />
+  <meta property="og:title" content="Betaroid Studios — Digital Design & Web Agency" />
+  <meta property="og:description" content="We convert designs into identities. Premium branding, UI/UX, and web development." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- CURSOR (desktop only) -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="#home"     class="nav-link font-talina">Home</a>
+        <a href="#work"     class="nav-link font-talina">Our Work</a>
+      </div>
+      <a href="#home" class="nav-logo font-talina" aria-label="Betaroid Studios">BETAROID STUDIOS</a>
+      <div class="nav-right">
+        <a href="#services" class="nav-link font-talina">Services</a>
+        <a href="#about"    class="nav-link font-talina">About us</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-mobile-links" id="navLinks">
+        <a href="#home"     class="nav-link font-talina">Home</a>
+        <a href="#work"     class="nav-link font-talina">Our Work</a>
+        <a href="#services" class="nav-link font-talina">Services</a>
+        <a href="#about"    class="nav-link font-talina">About us</a>
+        <a href="#contact"  class="nav-link font-talina">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="section hero-section" aria-label="Hero">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+    <div class="hero-noise"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow font-talina" data-reveal>
+        <span class="eyebrow-dot"></span>Premium Digital Agency
+      </div>
+      <h1 class="hero-title font-mexico-thin" data-reveal>
+        BETAROID<br>STUDIOS
+      </h1>
+      <p class="hero-sub font-talina" data-reveal>
+        We convert designs into identities
+      </p>
+      <div class="hero-cta" data-reveal>
+        <a href="#work" class="btn-primary font-talina">
+          <span>Explore Work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost font-talina">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint font-talina">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll</span>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hero-stat" data-reveal>
+        <span class="stat-num font-mexico-thin" data-count="120" data-suffix="+">120+</span>
+        <span class="stat-label font-talina">Projects</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat" data-reveal>
+        <span class="stat-num font-mexico-thin" data-count="98" data-suffix="%">98%</span>
+        <span class="stat-label font-talina">Satisfaction</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat" data-reveal>
+        <span class="stat-num font-mexico-thin" data-count="5" data-suffix="+">5+</span>
+        <span class="stat-label font-talina">Years</span>
+      </div>
+    </div>
+
+    <div class="hero-svg-wrap">
+      <img src="assets/Group 1.svg" alt="" class="hero-svg" />
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="font-mexico-thin">Branding</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">UI Design</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">Web Development</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">Motion</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">Strategy</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">Identity</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">Branding</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">UI Design</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">Web Development</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">Motion</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">Strategy</span><span class="mdot">·</span>
+      <span class="font-mexico-thin">Identity</span><span class="mdot">·</span>
+    </div>
+  </div>
+
+  <!-- OUR WORK -->
+  <section id="work" class="section work-section bento-section" aria-label="Our Work">
+    <div class="work-header">
+      <p class="section-eyebrow font-talina" data-reveal><span class="eyebrow-dot"></span>Selected Work</p>
+      <h2 class="section-title font-mexico-thin" data-reveal>Our WORK</h2>
+      <p class="section-sub font-talina" data-reveal>Precision delivered. Every pixel intentional.</p>
+      <a href="#contact" class="btn-outline font-talina" data-reveal>Start a Project →</a>
+    </div>
+
+    <!-- MAGIC BENTO GRID -->
+    <div class="card-grid" id="bentoGrid">
+      <div class="magic-bento-card magic-bento-card--border-glow particle-container">
+        <div class="magic-bento-card__header">
+          <div class="magic-bento-card__label font-talina">Branding</div>
+        </div>
+        <div class="magic-bento-card__content">
+          <h3 class="magic-bento-card__title font-mexico-thin">Brand Identity</h3>
+          <p class="magic-bento-card__description font-talina">Logos, systems, and visual languages built to last</p>
+        </div>
+      </div>
+      <div class="magic-bento-card magic-bento-card--border-glow particle-container">
+        <div class="magic-bento-card__header">
+          <div class="magic-bento-card__label font-talina">Design</div>
+        </div>
+        <div class="magic-bento-card__content">
+          <h3 class="magic-bento-card__title font-mexico-thin">UI / UX</h3>
+          <p class="magic-bento-card__description font-talina">Interfaces that feel inevitable and purposeful</p>
+        </div>
+      </div>
+      <div class="magic-bento-card magic-bento-card--border-glow particle-container">
+        <div class="magic-bento-card__header">
+          <div class="magic-bento-card__label font-talina">Development</div>
+        </div>
+        <div class="magic-bento-card__content">
+          <h3 class="magic-bento-card__title font-mexico-thin">Web Dev</h3>
+          <p class="magic-bento-card__description font-talina">Pixel-perfect builds with buttery performance</p>
+        </div>
+      </div>
+      <div class="magic-bento-card magic-bento-card--border-glow particle-container">
+        <div class="magic-bento-card__header">
+          <div class="magic-bento-card__label font-talina">Motion</div>
+        </div>
+        <div class="magic-bento-card__content">
+          <h3 class="magic-bento-card__title font-mexico-thin">Animation</h3>
+          <p class="magic-bento-card__description font-talina">Motion with meaning, not just movement</p>
+        </div>
+      </div>
+      <div class="magic-bento-card magic-bento-card--border-glow particle-container">
+        <div class="magic-bento-card__header">
+          <div class="magic-bento-card__label font-talina">Strategy</div>
+        </div>
+        <div class="magic-bento-card__content">
+          <h3 class="magic-bento-card__title font-mexico-thin">Digital Strategy</h3>
+          <p class="magic-bento-card__description font-talina">Positioning and messaging that cuts through</p>
+        </div>
+      </div>
+      <div class="magic-bento-card magic-bento-card--border-glow particle-container">
+        <div class="magic-bento-card__header">
+          <div class="magic-bento-card__label font-talina">Commerce</div>
+        </div>
+        <div class="magic-bento-card__content">
+          <h3 class="magic-bento-card__title font-mexico-thin">E-Commerce</h3>
+          <p class="magic-bento-card__description font-talina">Storefronts that convert browsers into buyers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section services-section" aria-label="Services">
+    <div class="services-header">
+      <p class="section-eyebrow font-talina" data-reveal><span class="eyebrow-dot"></span>What We Do</p>
+      <h2 class="section-title font-mexico-thin" data-reveal>SERVICES</h2>
+      <p class="section-sub font-talina" data-reveal>Everything your brand needs to dominate digitally.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-reveal>
+        <div class="service-icon-wrap"><span class="service-icon">◈</span></div>
+        <h3 class="service-title font-mexico-thin">Brand Identity</h3>
+        <p class="service-desc font-talina">Logos, visual systems, brand guidelines, and everything that makes you unmistakable.</p>
+        <span class="service-arrow font-talina">→</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon-wrap"><span class="service-icon">⊞</span></div>
+        <h3 class="service-title font-mexico-thin">UI / UX Design</h3>
+        <p class="service-desc font-talina">Research-driven interfaces that convert visitors into loyal customers.</p>
+        <span class="service-arrow font-talina">→</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon-wrap"><span class="service-icon">&lt;/&gt;</span></div>
+        <h3 class="service-title font-mexico-thin">Web Development</h3>
+        <p class="service-desc font-talina">Fast, accessible, and beautifully engineered websites and web applications.</p>
+        <span class="service-arrow font-talina">→</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon-wrap"><span class="service-icon">◎</span></div>
+        <h3 class="service-title font-mexico-thin">Motion & Animation</h3>
+        <p class="service-desc font-talina">Micro-interactions, scroll animations, and cinematic brand films.</p>
+        <span class="service-arrow font-talina">→</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon-wrap"><span class="service-icon">✦</span></div>
+        <h3 class="service-title font-mexico-thin">Digital Strategy</h3>
+        <p class="service-desc font-talina">Positioning, messaging, and go-to-market strategy that cuts through the noise.</p>
+        <span class="service-arrow font-talina">→</span>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-icon-wrap"><span class="service-icon">⬡</span></div>
+        <h3 class="service-title font-mexico-thin">E-Commerce</h3>
+        <p class="service-desc font-talina">Conversion-optimised storefronts that turn browsers into buyers.</p>
+        <span class="service-arrow font-talina">→</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about-section" aria-label="About Us">
+    <div class="about-grid">
+      <div class="about-left">
+        <p class="section-eyebrow font-talina" data-reveal><span class="eyebrow-dot"></span>Who We Are</p>
+        <h2 class="section-title font-mexico-thin" data-reveal>About Us</h2>
+        <p class="about-body font-talina" data-reveal>
+          Betaroid Studios is a boutique digital design and development agency obsessed with craft. We partner with ambitious brands to build digital experiences that don't just look good — they perform.
+        </p>
+        <p class="about-body font-talina" data-reveal>
+          From early-stage startups to established enterprises, we bring the same relentless attention to detail to every project. No templates. No shortcuts. Just exceptional work.
+        </p>
+        <div class="about-stats" data-reveal>
+          <div class="about-stat">
+            <span class="stat-big font-mexico-thin" data-count="5" data-suffix="+">5+</span>
+            <span class="stat-lbl font-talina">Years</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-big font-mexico-thin" data-count="120" data-suffix="+">120+</span>
+            <span class="stat-lbl font-talina">Projects</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-big font-mexico-thin" data-count="40" data-suffix="+">40+</span>
+            <span class="stat-lbl font-talina">Clients</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-right" data-reveal>
+        <div class="about-card-stack" id="aboutStack">
+          <div class="about-card about-card-back"></div>
+          <div class="about-card about-card-mid"></div>
+          <div class="about-card about-card-front">
+            <p class="about-quote font-mexico-thin">"We don't just build websites.<br>We build digital legacies."</p>
+            <span class="about-attr font-talina">— Betaroid Studios</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section" aria-label="Contact">
+    <div class="contact-inner">
+      <p class="section-eyebrow font-talina" data-reveal><span class="eyebrow-dot"></span>Let's Work Together</p>
+      <h2 class="contact-title font-mexico-thin" data-reveal>Got a project<br>in mind?</h2>
+      <p class="contact-sub font-talina" data-reveal>Tell us about it. We'll get back within 24 hours.</p>
+      <form class="contact-form" id="contactForm" novalidate data-reveal>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label font-talina" for="fname">Your Name</label>
+            <input class="form-input font-talina" type="text" id="fname" name="name" placeholder="John Doe" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label font-talina" for="femail">Email Address</label>
+            <input class="form-input font-talina" type="email" id="femail" name="email" placeholder="john@company.com" autocomplete="email" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label font-talina" for="fservice">Service Needed</label>
+          <select class="form-input font-talina" id="fservice" name="service">
+            <option value="">Select a service…</option>
+            <option>Brand Identity</option>
+            <option>UI / UX Design</option>
+            <option>Web Development</option>
+            <option>Motion & Animation</option>
+            <option>Digital Strategy</option>
+            <option>Full Package</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label font-talina" for="fmessage">Project Brief</label>
+          <textarea class="form-input font-talina" id="fmessage" name="message" rows="5" placeholder="Tell us about your project, goals, and timeline…" required></textarea>
+        </div>
+        <button class="btn-primary btn-submit font-talina" type="submit">
+          <span>Send Message</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="contact-deco font-mexico-thin" aria-hidden="true">LET'S BUILD</div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-logo font-talina">BETAROID STUDIOS</span>
+        <p class="footer-tagline font-talina">We convert designs into identities.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-col">
+          <span class="footer-col-title font-talina">Company</span>
+          <a href="#home"    class="footer-link font-talina">Home</a>
+          <a href="#about"   class="footer-link font-talina">About Us</a>
+          <a href="#work"    class="footer-link font-talina">Our Work</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title font-talina">Services</span>
+          <a href="#services" class="footer-link font-talina">Brand Identity</a>
+          <a href="#services" class="footer-link font-talina">UI / UX Design</a>
+          <a href="#services" class="footer-link font-talina">Web Development</a>
+          <a href="#services" class="footer-link font-talina">Motion Design</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title font-talina">Connect</span>
+          <a href="#" class="footer-link font-talina" rel="noopener">Instagram</a>
+          <a href="#" class="footer-link font-talina" rel="noopener">Dribbble</a>
+          <a href="#" class="footer-link font-talina" rel="noopener">LinkedIn</a>
+          <a href="#contact" class="footer-link font-talina">Contact Us</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy font-talina">© 2026 Betaroid Studios. All rights reserved.</span>
+      <span class="footer-copy font-talina">Crafted with obsession.</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  
+  <!-- DOCK -->
+  <div class="dock-outer" id="dock">
+    <div class="dock-panel">
+      <div class="dock-item" data-label="Home">
+        <div class="dock-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+      </div>
+      <div class="dock-item" data-label="Work">
+        <div class="dock-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        </div>
+      </div>
+      <div class="dock-item" data-label="Services">
+        <div class="dock-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+      </div>
+      <div class="dock-item" data-label="About">
+        <div class="dock-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+      </div>
+      <div class="dock-item" data-label="Contact">
+        <div class="dock-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </div>
+      </div>
+      <div class="dock-divider"></div>
+      <div class="dock-item" data-label="Instagram">
+        <div class="dock-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+        </div>
+      </div>
+      <div class="dock-item" data-label="Dribbble">
+        <div class="dock-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94"/><path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32"/><path d="M8.56 2.75c4.37 6 6 9.42 8 17.72"/></svg>
+        </div>
+      </div>
+      <div class="dock-item" data-label="LinkedIn">
+        <div class="dock-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
