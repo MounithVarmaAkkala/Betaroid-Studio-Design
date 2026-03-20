@@ -92,7 +92,7 @@ button { border: none; background: none; }
 .cursor-follower {
   position: fixed; top: 0; left: 0; z-index: 9998;
   width: 36px; height: 36px;
-  border: 1px solid rgba(168,85,247,0.5);
+  border: 1px solid rgba(200,241,53,0.5);
   border-radius: 50%;
   pointer-events: none;
   transform: translate(-50%, -50%);
@@ -113,7 +113,7 @@ body:has(button:hover) .cursor-follower { width: 56px; height: 56px; opacity: 0.
   border-bottom: 1px solid transparent;
 }
 .navbar.scrolled {
-  background: rgba(6, 6, 15, 0.88);
+  background: rgba(8, 8, 8, 0.92);
   backdrop-filter: blur(24px) saturate(180%);
   -webkit-backdrop-filter: blur(24px) saturate(180%);
   border-bottom-color: var(--white-08);
@@ -218,10 +218,11 @@ body:has(button:hover) .cursor-follower { width: 56px; height: 56px; opacity: 0.
 .btn-primary {
   display: inline-flex; align-items: center; gap: 10px;
   background: var(--accent);
-  color: var(--white);
+  color: #0c0c0c;
   font-size: 15px; letter-spacing: 0.04em;
   padding: 16px 32px;
   border-radius: 100px;
+  font-weight: 600;
   transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out), background 0.2s;
   box-shadow: 0 0 0 0 var(--accent-glow);
 }
@@ -260,7 +261,7 @@ body:has(button:hover) .cursor-follower { width: 56px; height: 56px; opacity: 0.
   justify-content: center;
   align-items: center;
   overflow: hidden;
-  background: radial-gradient(ellipse 100% 70% at 50% -10%, rgba(124,58,237,0.25) 0%, var(--bg-deep) 65%);
+  background: radial-gradient(ellipse 100% 70% at 50% -10%, rgba(200,241,53,0.08) 0%, var(--bg-deep) 65%);
 }
 .hero-noise {
   position: absolute; inset: 0; z-index: 0;
@@ -331,7 +332,7 @@ body:has(button:hover) .cursor-follower { width: 56px; height: 56px; opacity: 0.
 ══════════════════════════════════════════ */
 .marquee-wrap {
   width: 100%; overflow: hidden;
-  background: linear-gradient(90deg, var(--accent) 0%, var(--accent-bright) 50%, var(--accent) 100%);
+  background: var(--accent);
   padding: 14px 0;
   position: relative; z-index: 3;
 }
@@ -341,7 +342,7 @@ body:has(button:hover) .cursor-follower { width: 56px; height: 56px; opacity: 0.
   animation: marquee 22s linear infinite;
   width: max-content;
 }
-.marquee-track span { font-size: 15px; letter-spacing: 0.1em; color: var(--white); }
+.marquee-track span { font-size: 15px; letter-spacing: 0.1em; color: #0c0c0c; font-weight: 600; }
 .marquee-dot { opacity: 0.5; }
 @keyframes marquee {
   from { transform: translateX(0); }
@@ -381,7 +382,7 @@ body:has(button:hover) .cursor-follower { width: 56px; height: 56px; opacity: 0.
 .service-card::before {
   content: '';
   position: absolute; inset: 0;
-  background: radial-gradient(ellipse 80% 60% at 0% 0%, rgba(124,58,237,0.1) 0%, transparent 60%);
+  background: radial-gradient(ellipse 80% 60% at 0% 0%, rgba(200,241,53,0.07) 0%, transparent 60%);
   opacity: 0;
   transition: opacity 0.4s var(--ease-out);
 }
@@ -392,7 +393,7 @@ body:has(button:hover) .cursor-follower { width: 56px; height: 56px; opacity: 0.
   width: 56px; height: 56px;
   display: flex; align-items: center; justify-content: center;
   background: var(--accent-dim);
-  border: 1px solid rgba(124,58,237,0.2);
+  border: 1px solid rgba(200,241,53,0.15);
   border-radius: 14px;
 }
 .service-title {
@@ -448,7 +449,7 @@ body:has(button:hover) .cursor-follower { width: 56px; height: 56px; opacity: 0.
 .about-card-stack { position: relative; width: 420px; height: 340px; }
 .about-card {
   position: absolute; border-radius: 24px;
-  border: 1px solid rgba(124,58,237,0.2);
+  border: 1px solid rgba(200,241,53,0.15);
 }
 .about-card-back {
   width: 340px; height: 260px;
@@ -525,11 +526,11 @@ body:has(button:hover) .cursor-follower { width: 56px; height: 56px; opacity: 0.
 }
 .form-input::placeholder { color: rgba(255,255,255,0.25); }
 .form-input:focus {
-  border-color: rgba(124,58,237,0.6);
-  background: rgba(124,58,237,0.06);
+  border-color: rgba(200,241,53,0.6);
+  background: rgba(200,241,53,0.04);
 }
 textarea.form-input { resize: vertical; min-height: 140px; }
-select.form-input option { background: #0f0f1a; }
+select.form-input option { background: #111111; }
 .btn-submit { align-self: flex-start; margin-top: 8px; }
 
 /* Big decorative text */
@@ -585,19 +586,19 @@ select.form-input option { background: #0f0f1a; }
 }
 .hero-orb-1 {
   width: 700px; height: 700px;
-  background: radial-gradient(circle, rgba(124,58,237,0.2) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(200,241,53,0.1) 0%, transparent 70%);
   top: 20%; left: 50%;
   animation-delay: 0s;
 }
 .hero-orb-2 {
   width: 500px; height: 500px;
-  background: radial-gradient(circle, rgba(245,158,11,0.12) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(200,241,53,0.06) 0%, transparent 70%);
   top: 60%; left: 20%;
   animation-delay: -3s;
 }
 .hero-orb-3 {
   width: 400px; height: 400px;
-  background: radial-gradient(circle, rgba(168,85,247,0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(200,241,53,0.07) 0%, transparent 70%);
   top: 30%; left: 80%;
   animation-delay: -1.5s;
 }
@@ -648,14 +649,14 @@ select.form-input option { background: #0f0f1a; }
 .about-card-front {
   box-shadow:
     0 24px 80px rgba(0,0,0,0.6),
-    0 0 60px rgba(124,58,237,0.15),
+    0 0 60px rgba(200,241,53,0.08),
     inset 0 1px 0 rgba(255,255,255,0.06);
 }
 .about-card-front::before {
   content: '';
   position: absolute; inset: 0;
   border-radius: 24px;
-  background: radial-gradient(ellipse 70% 50% at 20% 20%, rgba(124,58,237,0.1) 0%, transparent 60%);
+  background: radial-gradient(ellipse 70% 50% at 20% 20%, rgba(200,241,53,0.07) 0%, transparent 60%);
   pointer-events: none;
 }
 
@@ -669,7 +670,7 @@ select.form-input option { background: #0f0f1a; }
   content: '';
   position: absolute; top: 0; left: 10%; right: 10%;
   height: 1px;
-  background: linear-gradient(to right, transparent, rgba(124,58,237,0.4), transparent);
+  background: linear-gradient(to right, transparent, rgba(200,241,53,0.2), transparent);
 }
 
 /* ══════════════════════════════════════════
@@ -686,7 +687,7 @@ select.form-input option { background: #0f0f1a; }
   content: '';
   position: absolute; top: 0; left: 0; right: 0;
   height: 1px;
-  background: linear-gradient(to right, transparent, rgba(124,58,237,0.5), transparent);
+  background: linear-gradient(to right, transparent, rgba(200,241,53,0.25), transparent);
   pointer-events: none;
 }
 
@@ -884,8 +885,8 @@ a, button, input, textarea, select, .magic-bento-card, .service-card, .dock-item
   padding: 2px;
   background: radial-gradient(
     var(--glow-radius) circle at var(--glow-x) var(--glow-y),
-    rgba(124, 58, 237, calc(var(--glow-intensity) * 0.8)) 0%,
-    rgba(124, 58, 237, calc(var(--glow-intensity) * 0.4)) 30%,
+    rgba(200, 241, 53, calc(var(--glow-intensity) * 0.9)) 0%,
+    rgba(200, 241, 53, calc(var(--glow-intensity) * 0.5)) 30%,
     transparent 60%
   );
   border-radius: inherit;
@@ -901,8 +902,8 @@ a, button, input, textarea, select, .magic-bento-card, .service-card, .dock-item
 
 .magic-bento-card--border-glow:hover {
   box-shadow:
-    0 4px 20px rgba(124, 58, 237, 0.25),
-    0 0 30px rgba(168, 85, 247, 0.2);
+    0 4px 20px rgba(200, 241, 53, 0.15),
+    0 0 30px rgba(200, 241, 53, 0.1);
 }
 
 /* Particle container */
@@ -917,7 +918,7 @@ a, button, input, textarea, select, .magic-bento-card, .service-card, .dock-item
   height: 4px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 6px rgba(168, 85, 247, 0.8);
+  box-shadow: 0 0 6px rgba(200, 241, 53, 0.8);
   pointer-events: none;
   z-index: 100;
 }
@@ -931,11 +932,11 @@ a, button, input, textarea, select, .magic-bento-card, .service-card, .dock-item
   pointer-events: none;
   background: radial-gradient(
     circle,
-    rgba(124, 58, 237, 0.15) 0%,
-    rgba(124, 58, 237, 0.08) 15%,
-    rgba(124, 58, 237, 0.04) 25%,
-    rgba(124, 58, 237, 0.02) 40%,
-    rgba(124, 58, 237, 0.01) 65%,
+    rgba(200, 241, 53, 0.12) 0%,
+    rgba(200, 241, 53, 0.06) 15%,
+    rgba(200, 241, 53, 0.03) 25%,
+    rgba(200, 241, 53, 0.015) 40%,
+    rgba(200, 241, 53, 0.005) 65%,
     transparent 70%
   );
   z-index: 200;
@@ -982,7 +983,7 @@ a, button, input, textarea, select, .magic-bento-card, .service-card, .dock-item
   width: 56px; height: 56px;
   display: flex; align-items: center; justify-content: center;
   background: var(--accent-dim);
-  border: 1px solid rgba(124,58,237,0.2);
+  border: 1px solid rgba(200,241,53,0.15);
   border-radius: 14px;
   flex-shrink: 0;
 }
@@ -1007,7 +1008,7 @@ a, button, input, textarea, select, .magic-bento-card, .service-card, .dock-item
   .nav-mobile-links {
     display: flex;
     position: fixed; inset: 0; top: var(--nav-h);
-    background: rgba(6, 6, 15, 0.97);
+    background: rgba(8, 8, 8, 0.97);
     backdrop-filter: blur(24px);
     flex-direction: column;
     align-items: center; justify-content: center;
@@ -1168,7 +1169,7 @@ a, button, input, textarea, select, .magic-bento-card, .service-card, .dock-item
 
 .dock-item:hover {
   background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(124, 58, 237, 0.5);
+  border-color: rgba(200, 241, 53, 0.5);
 }
 
 .dock-item:active {
@@ -1301,7 +1302,7 @@ html {
   .magic-bento-card,
   .service-card,
   .dock-item {
-    -webkit-tap-highlight-color: rgba(124, 58, 237, 0.1);
+    -webkit-tap-highlight-color: rgba(200, 241, 53, 0.1);
   }
   
   /* Disable hover effects on touch devices */
