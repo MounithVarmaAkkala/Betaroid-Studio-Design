@@ -205,7 +205,7 @@
   const isMobile = window.innerWidth <= 768;
   if (isMobile) return;
 
-  const GLOW_COLOR = '200, 241, 53';
+  const GLOW_COLOR = '255, 77, 0';
   const SPOTLIGHT_RADIUS = 300;
   const PARTICLE_COUNT = 12;
 
