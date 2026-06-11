@@ -4,13 +4,13 @@ Premium digital design and web development agency website.
 
 ## Features
 
-- 🎨 Modern, award-winning design
-- ✨ Interactive animations with GSAP
-- 🎯 Magic Bento grid with spotlight effects
-- 📱 Fully responsive (mobile-first)
-- 🚀 Optimized performance
-- 🎭 Animated dock navigation
-- 🌙 Dark theme with purple/red accents
+-  Modern, award-winning design
+-  Interactive animations with GSAP
+-  Magic Bento grid with spotlight effects
+-  Fully responsive (mobile-first)
+-  Optimized performance
+-  Animated dock navigation
+-  Dark theme with purple/red accents
 
 ## Tech Stack
 
